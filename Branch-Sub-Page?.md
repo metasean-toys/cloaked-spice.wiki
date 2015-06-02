@@ -1,13 +1,13 @@
+***
+### Version 0.2.0 status: [![Queued](https://badge.waffle.io/amark/gun.svg?label=Queue&title=Queue)](http://waffle.io/amark/gun) [![In Progress](https://badge.waffle.io/amark/gun.svg?label=InProgress&title=In%20Progress)](http://waffle.io/amark/gun) [![Pending Deploy](https://badge.waffle.io/amark/gun.svg?label=Pending&title=Done)](http://waffle.io/amark/gun)
+***
 
-NOTE: Version 0.2.0 status: [![Queued](https://badge.waffle.io/amark/gun.svg?label=Queue&title=Queue)](http://waffle.io/amark/gun) [![In Progress](https://badge.waffle.io/amark/gun.svg?label=InProgress&title=In%20Progress)](http://waffle.io/amark/gun) [![Pending Deploy](https://badge.waffle.io/amark/gun.svg?label=Pending&title=Done)](http://waffle.io/amark/gun)
-
-
-=== Background on:
+### Background on:
   - [[JSON Data Format|JSON-Data-Format]]
   - [[Semantics|Semantics]]
   - [[Partials and Circular References|Partials-and-Circular-References]]
 
-=== 0.1.0 API and How to:
+### 0.1.0 API and How to:
   - Basic [[Wire Protocol|Wire-Protocols-(v.0.1.0)]] methods
   - [[Internals|Internals-(v.0.1.0)]]
   - [[Middleware Plugin Hooks|Middleware Plugin Hooks-(v.0.1.0)]]
@@ -16,7 +16,7 @@ NOTE: Version 0.2.0 status: [![Queued](https://badge.waffle.io/amark/gun.svg?lab
   - [[Reactive and Chainable API|Reactive-and-Chainable-API-(v.0.1.0)]] methods  
   - [[How to Create a GUN|How-to-Create-GUN]] library in a new language
 
-=== More about GUN: 
+### More about GUN: 
   - [[CAP Theorem|CAP-Theorem]]
   - [[Conflict Resolution|Conflict-Resolution-with-Guns]]
   - [[Sharding|Sharding]]
